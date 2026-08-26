@@ -2,6 +2,8 @@
 
 Standalone production prototype for **G-Beauty Viễn Triều, Nha Trang**. This repository contains the G-Beauty product only — no commercial-proposal, case-study or SYNTUM content.
 
+**Current baseline:** client landing + Mini App + demo admin are migrated to the standalone production repository.
+
 ## Product surfaces
 - `/` — G-Beauty client landing
 - `/miniapp/` — mobile-first Mini App demo
