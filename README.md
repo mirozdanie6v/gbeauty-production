@@ -35,3 +35,9 @@ No secrets belong in the repository.
 
 ## Data status
 Contact/address and source imagery are adapted from the existing G-Beauty prototype. Before a real client launch, re-confirm specialist roster, prices/availability, approved media, booking destination and Telegram integration.
+
+
+<!-- viiversion-case-library -->
+## Portfolio case
+
+[Product purpose, user journey and engineering evidence](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/g-beauty.md) · [All VIIVERSION cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md)
